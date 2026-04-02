@@ -1,6 +1,6 @@
 # 🎋 BambooEat
 
-> A lightweight Paper plugin that makes bamboo edible — complete with eating animation, particles, and sound.
+> A lightweight Paper plugin that makes bamboo edible — complete with eating animation, particles, and sound. 
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21.x-brightgreen)
 ![Paper](https://img.shields.io/badge/Server-Paper-blue)
