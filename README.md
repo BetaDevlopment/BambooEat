@@ -9,20 +9,20 @@
 
 ---
 
-## ✨ Features
+## Features
 
-- 🍃 Bamboo is now edible — right-click to eat just like any vanilla food
-- 🎬 Custom eating animation with arm swing and item particles
-- 🔊 Layered eating sounds (generic eat + bamboo hit) for a satisfying crunch
-- ⚖️ Balanced stats — bamboo is a weak survival food, not a cheese item
-- ⏱️ Configurable eat speed, hunger restore, saturation, and cooldown
-- 🧱 Smart placement detection — right-clicking to **plant** bamboo still works normally
-- 🌐 Fully compatible with **Geyser** (Bedrock players see and hear all effects)
-- ⚙️ Reload config without restarting the server
+- Bamboo is now edible — right-click to eat just like any vanilla food
+- Custom eating animation with arm swing and item particles
+- Layered eating sounds (generic eat + bamboo hit) for a satisfying crunch
+- Balanced stats — bamboo is a weak survival food, not a cheese item
+- Configurable eat speed, hunger restore, saturation, and cooldown
+- Smart placement detection — right-clicking to **plant** bamboo still works normally
+- Fully compatible with **Geyser** (Bedrock players see and hear all effects)
+- Reload config without restarting the server
 
 ---
 
-## 📋 Requirements
+## Requirements
 
 | Requirement | Version |
 |-------------|---------|
@@ -30,11 +30,11 @@
 | Paper / Purpur | 1.21.0 – 1.21.x |
 | Geyser *(optional)* | Any current release |
 
-> ⚠️ **Does not support 1.20.x.** The plugin uses the `FoodComponent` API introduced in Paper 1.21.
+> **Does not support 1.20.x.** The plugin uses the `FoodComponent` API introduced in Paper 1.21.
 
 ---
 
-## 🚀 Installation
+## Installation
 
 1. Purchase and download the plugin from **[BuiltByBit](https://builtbybit.com/resources/bambooeat-edible-bamboo-plugin.101395/)**
 2. Drop the JAR into your server's `/plugins` folder
@@ -44,7 +44,7 @@
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 ```yaml
 # ╔══════════════════════════════════════╗
@@ -92,7 +92,7 @@ Bamboo is intentionally weak — good for emergencies, not a replacement for rea
 
 ---
 
-## 🛠️ Commands & Permissions
+## Commands & Permissions
 
 | Command | Permission | Description |
 |---------|-----------|-------------|
@@ -102,19 +102,19 @@ Bamboo is intentionally weak — good for emergencies, not a replacement for rea
 
 ---
 
-## 🌐 Bedrock / Geyser Support
+## Bedrock / Geyser Support
 
-> ⚠️ **Bedrock Edition Notice:** Bedrock players (via Geyser) have full functionality — hunger restore, sounds, particles and burp all work perfectly. However due to a Bedrock client limitation, the eating hand animation is not visible on Bedrock. We are currently working on a custom texture pack solution to make the full experience available for Bedrock players as well. This will be released as a **free update** once ready. Stay tuned in our Discord for updates!
+> **Bedrock Edition Notice:** Bedrock players (via Geyser) have full functionality — hunger restore, sounds, particles and burp all work perfectly. However due to a Bedrock client limitation, the eating hand animation is not visible on Bedrock. We are currently working on a custom texture pack solution to make the full experience available for Bedrock players as well. This will be released as a **free update** once ready. Stay tuned in our Discord for updates!
 
 | Feature | Java | Bedrock (Geyser) |
 |---------|------|-----------------|
-| Hunger restore | ✅ | ✅ |
-| Sounds & burp | ✅ | ✅ |
-| Particles | ✅ | ✅ |
-| Eating hand animation | ✅ | ⚠️ Coming soon |
+| Hunger restore | Yes | Yes |
+| Sounds & burp | Yes | Yes |
+| Particles | Yes | Yes |
+| Eating hand animation | Yes | Coming soon |
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
